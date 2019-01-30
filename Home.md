@@ -1,6 +1,6 @@
 Glosario
 
-**Enterprise Architecture **
+**Enterprise Architecture**
 
 Es un plano conceptual que define la estructura y operaciones de una organización. Cuenta con cuatro perspectivas, la de negocios, que define los procesos y estandares en las que el negocio opera en su día a día, la de aplicación, que define la interacción entre los procesos que utiliza la organización, la de información, que clasifica la información a secas que la organización necesita para operar eficientemente, y la de tecnología, que define el hardware, sistemas operativos, programación y soluciones de redes usadas por la organización. 
 
