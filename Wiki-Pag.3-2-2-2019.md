@@ -22,3 +22,21 @@ Es un paquete de programas que consolida herramientas básicas para escribir y p
 
 Es una metodología usada en análisis de sistemas para analizar, clarificar y organizar requisitos de sistemas. Está formado por un conjunto de secuencias posibles de interacciones entre sistemas y usuarios en un ambiente particular y relacionado con una meta particular.
  
+**Modularidad**
+
+Es el proceso de dividir un programa de computadora en varios subprogramas separados. Un módulo es un componente separado de software, el cual comúnmente se usa en una gran variedad de aplicaciones y funciones junto con otros componentes del sistema.
+
+**Instanciación**
+
+Es el proceso de leer o especificar información, como los valores y el tipo de almacenamiento de un campo de datos. Para optimizar los recursos del sistema, la instanciación es un proceso dirigido por el usuario, que le indica al software que lea los valores especificando opciones en la pestaña Tipos de un nodo de origen o ejecutando los datos a través de un nodo Tipo.
+https://www.ibm.com/support/knowledgecenter/es/SS3RA7_sub/modeler_mainhelp_client_ddita/clementine/typenode_instantiation.html
+
+**Casteo**
+
+Es un procedimiento para transformar una variable primitiva de un tipo a otro, o transformar un objeto de una clase a otra clase siempre y cuando haya una relación de herencia entre ambas.
+http://labojava.blogspot.com/2012/05/casteos.html
+
+**Concatenación**
+
+Es una operación que consiste en la unión de dos o más caracteres para desarrollar una cadena de caracteres. Esta cadena es una secuencia finita y ordenada de elementos que forman parte de un determinado lenguaje formal. Puede llevarse a cabo uniendo dos cadenas de caracteres o enlazando un carácter a otra cadena.
+https://definicion.de/concatenacion/
